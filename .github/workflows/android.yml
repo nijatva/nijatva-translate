@@ -26,10 +26,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      # The suite guard is consumed as an included build until it is published.
-      - name: Check out no-gms-check
-        run: git clone --depth 1 https://github.com/nijatva/no-gms-check.git ../no-gms-check
-
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
