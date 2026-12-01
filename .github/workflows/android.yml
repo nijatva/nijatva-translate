@@ -31,8 +31,7 @@ jobs:
         with:
           gradle-version: '8.9'
 
-            - name: Unit tests
-              - name: Unit tests
+                  - name: Unit tests
         run: gradle testDebugUnitTest --no-daemon
         env:
           GITHUB_ACTOR: ${{ github.actor }}
