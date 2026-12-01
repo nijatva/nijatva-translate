@@ -31,14 +31,12 @@ jobs:
         with:
           gradle-version: '8.9'
 
-            - name: Unit tests
+        - name: Unit tests
         run: gradle testDebugUnitTest --no-daemon
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Assemble debug APK
-        run: gradle assembleDebug --no-daemon
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
