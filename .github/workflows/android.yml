@@ -36,10 +36,6 @@ jobs:
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      # checkNoGms runs as part of check; this makes it part of CI too.
-      - name: No Play Services, no Firebase
-        run: gradle checkNoGms --no-daemon
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
